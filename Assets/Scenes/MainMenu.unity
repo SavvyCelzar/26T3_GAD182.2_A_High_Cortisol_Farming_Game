@@ -547,6 +547,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &542812195 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1116484833267222967, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+  m_PrefabInstance: {fileID: 5334246353777096504}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &550111439
 GameObject:
   m_ObjectHideFlags: 0
@@ -725,6 +730,30 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 542812195}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 707690368}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &550111442
 MonoBehaviour:
@@ -987,6 +1016,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 648586781}
   m_CullTransparentMesh: 1
+--- !u!1 &707690368 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1841077838516017335, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+  m_PrefabInstance: {fileID: 5334246353777096504}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &724533227
 GameObject:
   m_ObjectHideFlags: 0
@@ -3283,7 +3317,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Programming And In-Game Background Artwork
+  m_text: 'Programming And In-Game Environment Asset Artworks
 
     Savvy Celzar
 
@@ -3294,14 +3328,14 @@ MonoBehaviour:
     Robert Brooks - GameDeveloperStudio.com
 
 
-    <a
-    href="https://www.vecteezy.com/free-vector/farm">Main Menu Farm Vector Background
-    Art - Vecteezy</a>
+    Main
+    Menu Farm Vector Background Art - Vecteezy
 
 
     Background Music
 
-    Kevin Macleod - Incompetech.com '
+    Kevin
+    Macleod - Incompetech.com '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3485,9 +3519,37 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1979315113}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 542812195}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754637934587025949, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4429552730982399439, guid: b6197802a435a3e43bb3c9d64c6fffc5, type: 3}
       propertyPath: m_Name
       value: HowToPlayCanvas

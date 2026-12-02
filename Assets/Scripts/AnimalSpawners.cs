@@ -9,7 +9,7 @@ public class AnimalSpawners : Timer
 
     private float currentSpawnRate;
    [SerializeField] private float startingSpawnRate = 2.5f;
-    private float minimumSpawnRate = 0.5f;
+    private float minimumSpawnRate = 1f;
 
     private float increaseSpawnRateBy = 0.5f; 
     private float secondsToSpawnIncrease = 20f;

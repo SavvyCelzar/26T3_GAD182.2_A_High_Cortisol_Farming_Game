@@ -44,11 +44,13 @@ public class WinScreen : MonoBehaviour
 
     public void Replay()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void QuitToMenu()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("MainMenu"); // Change the name to whatever we call the main menu later in development.
     }
 }

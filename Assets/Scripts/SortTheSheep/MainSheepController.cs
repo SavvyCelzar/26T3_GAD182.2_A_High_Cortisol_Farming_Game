@@ -17,6 +17,10 @@ namespace SAE.GAD182.Project2.SortTheSheep
         [SerializeField] protected Transform sortArea;
         [SerializeField] protected Transform despawnArea;
 
+        [SerializeField] protected Canvas pauseScreen;
+        [SerializeField] protected Canvas gameOverScreen;
+        [SerializeField] protected Canvas winScreen;
+
         protected Vector2 originalPosition;
         protected bool isSortedCorrectly = false;
         protected bool amIBeingDragged = false; // Checks if the object tied to the script is being dragged
@@ -39,6 +43,10 @@ namespace SAE.GAD182.Project2.SortTheSheep
 
             originalPosition = transform.position;
             PlayRandomAnimalSound();
+
+            pauseScreen = GameObject.Find("PauseScreen").GetComponent<Canvas>();
+            gameOverScreen = GameObject.Find("GameOverScreen").GetComponent<Canvas>();
+            winScreen = GameObject.Find("WinScreen").GetComponent<Canvas>();
         }
 
         protected virtual void Update()
@@ -73,15 +81,27 @@ namespace SAE.GAD182.Project2.SortTheSheep
         {
            if(anyObjectBeingDragged) return;
 
+           if (pauseScreen.enabled == true || gameOverScreen.enabled == true || winScreen.enabled == true)
+           {
+                return;
+           }
+
            anyObjectBeingDragged = true;
            amIBeingDragged = true;
 
            Debug.Log("Being Dragged");
+
+            
         }
 
         protected virtual void OnMouseDrag()
         {
             if (!amIBeingDragged) return; // Only attach to mouse and move around IF this was the first object clicked on.
+
+            if (pauseScreen.enabled == true || gameOverScreen.enabled == true || winScreen.enabled == true)
+            {
+                return;
+            }
 
             if (amIBeingDragged == true && isSortedCorrectly == false)
             {

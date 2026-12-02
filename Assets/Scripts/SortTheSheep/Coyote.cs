@@ -67,6 +67,12 @@ namespace SAE.GAD182.Project2.SortTheSheep
         protected override void OnMouseDown()
         {
             base.OnMouseDown();
+
+            if (pauseScreen.enabled == true || gameOverScreen.enabled == true || winScreen.enabled == true)
+            {
+                return;
+            }
+
             PlayRandomAnimalSound();
         }
         protected override void OnMouseDrag()

@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 
 public class PauseScreen : MonoBehaviour
@@ -31,6 +32,7 @@ public class PauseScreen : MonoBehaviour
             backgroundMusic.Pause();
             pauseEnabledSFX.Play();
         }
+
     }
 
     private void GetUIReferencesAndListeners()
