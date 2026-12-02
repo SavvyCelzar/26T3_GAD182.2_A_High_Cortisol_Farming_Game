@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 29174a9d4d7cab84f9dff79b8e11ea26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3515965052523313547
+    second: __black_sheep_1_idle_0
+  - first:
+      213: -5976159846110583160
+    second: __black_sheep_1_idle_1
+  - first:
+      213: 1320773889401252571
+    second: __black_sheep_1_idle_2
+  - first:
+      213: -8786613948490473868
+    second: __black_sheep_1_idle_3
+  - first:
+      213: 6740636372009739635
+    second: __black_sheep_1_idle_4
+  - first:
+      213: 6971191595752165019
+    second: __black_sheep_1_idle_5
+  - first:
+      213: -1358291369460572645
+    second: __black_sheep_1_idle_6
+  - first:
+      213: -8597261641425554897
+    second: __black_sheep_1_idle_7
+  - first:
+      213: 407512419846056931
+    second: __black_sheep_1_idle_8
+  - first:
+      213: -2888863486115479829
+    second: __black_sheep_1_idle_9
+  - first:
+      213: 5528504540428531537
+    second: __black_sheep_1_idle_10
+  - first:
+      213: 4619747968403675084
+    second: __black_sheep_1_idle_11
+  - first:
+      213: 4060538945849469549
+    second: __black_sheep_1_idle_12
+  - first:
+      213: 9015953215049409370
+    second: __black_sheep_1_idle_13
+  - first:
+      213: -1429008554769497457
+    second: __black_sheep_1_idle_14
+  - first:
+      213: -3279339808373011543
+    second: __black_sheep_1_idle_15
+  - first:
+      213: 5698722456022026642
+    second: __black_sheep_1_idle_16
+  - first:
+      213: -917517945076984696
+    second: __black_sheep_1_idle_17
+  - first:
+      213: 659773737025029119
+    second: __black_sheep_1_idle_18
+  - first:
+      213: -3066755248156473837
+    second: __black_sheep_1_idle_19
+  - first:
+      213: -2080595234962120691
+    second: __black_sheep_1_idle_20
+  - first:
+      213: 1234719272642258349
+    second: __black_sheep_1_idle_21
+  - first:
+      213: -59097965789166145
+    second: __black_sheep_1_idle_22
+  - first:
+      213: 3439858172156129714
+    second: __black_sheep_1_idle_23
+  - first:
+      213: 7865995552027215117
+    second: __black_sheep_1_idle_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1507
+        width: 310
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89f65e36973bc030800000000000000
+      internalID: 3515965052523313547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_1
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1507
+        width: 310
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88620a3784a601da0800000000000000
+      internalID: -5976159846110583160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_2
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1507
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda6f5acad4545210800000000000000
+      internalID: 1320773889401252571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1507
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e9bb5da2daf0680800000000000000
+      internalID: -8786613948490473868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1507
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375e7b1211d8b8d50800000000000000
+      internalID: 6740636372009739635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_5
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1144
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e0ff542d5aeb060800000000000000
+      internalID: 6971191595752165019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1144
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ed2dd2231662de0800000000000000
+      internalID: -1358291369460572645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_7
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 1144
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22fcbd561460b880800000000000000
+      internalID: -8597261641425554897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_8
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1144
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebeb720366c7a500800000000000000
+      internalID: 407512419846056931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_9
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1144
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee7d7917f1b8e7d0800000000000000
+      internalID: -2888863486115479829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 781
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1577067969139bc40800000000000000
+      internalID: 5528504540428531537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 781
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc798800d44ac1040800000000000000
+      internalID: 4619747968403675084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_12
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 781
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a2ff758aee95830800000000000000
+      internalID: 4060538945849469549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 781
+        width: 312
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53af863ea91f1d70800000000000000
+      internalID: 9015953215049409370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 781
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8248f76a442b2ce0800000000000000
+      internalID: -1429008554769497457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_15
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 418
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab0128a1d17d72d0800000000000000
+      internalID: -3279339808373011543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_16
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 418
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2990cb071ede51f40800000000000000
+      internalID: 5698722456022026642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_17
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 418
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884d3a84a425443f0800000000000000
+      internalID: -917517945076984696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 418
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3428bd7bcf72900800000000000000
+      internalID: 659773737025029119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 418
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3168194a952b075d0800000000000000
+      internalID: -3066755248156473837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_20
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 55
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0066b248ad3023e0800000000000000
+      internalID: -2080595234962120691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_21
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 55
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5ab2bf2aa922110800000000000000
+      internalID: 1234719272642258349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_22
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 55
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5403696ba0e2ff0800000000000000
+      internalID: -59097965789166145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 55
+        width: 311
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1371d48c4dcbf20800000000000000
+      internalID: 3439858172156129714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __black_sheep_1_idle_24
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 55
+        width: 310
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05826b5741a92d60800000000000000
+      internalID: 7865995552027215117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      __black_sheep_1_idle_0: 3515965052523313547
+      __black_sheep_1_idle_1: -5976159846110583160
+      __black_sheep_1_idle_10: 5528504540428531537
+      __black_sheep_1_idle_11: 4619747968403675084
+      __black_sheep_1_idle_12: 4060538945849469549
+      __black_sheep_1_idle_13: 9015953215049409370
+      __black_sheep_1_idle_14: -1429008554769497457
+      __black_sheep_1_idle_15: -3279339808373011543
+      __black_sheep_1_idle_16: 5698722456022026642
+      __black_sheep_1_idle_17: -917517945076984696
+      __black_sheep_1_idle_18: 659773737025029119
+      __black_sheep_1_idle_19: -3066755248156473837
+      __black_sheep_1_idle_2: 1320773889401252571
+      __black_sheep_1_idle_20: -2080595234962120691
+      __black_sheep_1_idle_21: 1234719272642258349
+      __black_sheep_1_idle_22: -59097965789166145
+      __black_sheep_1_idle_23: 3439858172156129714
+      __black_sheep_1_idle_24: 7865995552027215117
+      __black_sheep_1_idle_3: -8786613948490473868
+      __black_sheep_1_idle_4: 6740636372009739635
+      __black_sheep_1_idle_5: 6971191595752165019
+      __black_sheep_1_idle_6: -1358291369460572645
+      __black_sheep_1_idle_7: -8597261641425554897
+      __black_sheep_1_idle_8: 407512419846056931
+      __black_sheep_1_idle_9: -2888863486115479829
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: d551c4bd5b4272e4db9ea0c66ce3d6f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3209058270542846551
+    second: __white_sheep_2_eating_0
+  - first:
+      213: -5740661157784271553
+    second: __white_sheep_2_eating_1
+  - first:
+      213: -1944233917915402912
+    second: __white_sheep_2_eating_2
+  - first:
+      213: 4962182410508732200
+    second: __white_sheep_2_eating_3
+  - first:
+      213: -959260890846567408
+    second: __white_sheep_2_eating_4
+  - first:
+      213: -3121486320302602919
+    second: __white_sheep_2_eating_5
+  - first:
+      213: -1820721990052271382
+    second: __white_sheep_2_eating_6
+  - first:
+      213: 8257534594451152497
+    second: __white_sheep_2_eating_7
+  - first:
+      213: 3041202813601035690
+    second: __white_sheep_2_eating_8
+  - first:
+      213: -4144102130361724029
+    second: __white_sheep_2_eating_9
+  - first:
+      213: 1717324594540711212
+    second: __white_sheep_2_eating_10
+  - first:
+      213: -776431820332010960
+    second: __white_sheep_2_eating_11
+  - first:
+      213: 2353316980920671073
+    second: __white_sheep_2_eating_12
+  - first:
+      213: 1484540453247794899
+    second: __white_sheep_2_eating_13
+  - first:
+      213: -1341646429736478324
+    second: __white_sheep_2_eating_14
+  - first:
+      213: -8333614862199132970
+    second: __white_sheep_2_eating_15
+  - first:
+      213: 8895891306688698897
+    second: __white_sheep_2_eating_16
+  - first:
+      213: 3774464569696140677
+    second: __white_sheep_2_eating_17
+  - first:
+      213: -1510734086961655032
+    second: __white_sheep_2_eating_18
+  - first:
+      213: -7095875581343641381
+    second: __white_sheep_2_eating_19
+  - first:
+      213: 4380290374251412116
+    second: __white_sheep_2_eating_20
+  - first:
+      213: 2036142453641009955
+    second: __white_sheep_2_eating_21
+  - first:
+      213: 973148886433605905
+    second: __white_sheep_2_eating_22
+  - first:
+      213: -8663948993615458883
+    second: __white_sheep_2_eating_23
+  - first:
+      213: -2059134934018582761
+    second: __white_sheep_2_eating_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1521
+        width: 331
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a5c37ae7dd88c20800000000000000
+      internalID: 3209058270542846551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_1
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1521
+        width: 332
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35c262a7131550b0800000000000000
+      internalID: -5740661157784271553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_2
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1521
+        width: 332
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de26a7d81b405e0800000000000000
+      internalID: -1944233917915402912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_3
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1521
+        width: 333
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82780119c963dd440800000000000000
+      internalID: 4962182410508732200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_4
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 1521
+        width: 334
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0146a2a5d4500b2f0800000000000000
+      internalID: -959260890846567408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1154
+        width: 334
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9554f13eab04ea4d0800000000000000
+      internalID: -3121486320302602919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_6
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1154
+        width: 335
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea21342ffe7bb6e0800000000000000
+      internalID: -1820721990052271382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1154
+        width: 336
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e92ce96f7a89270800000000000000
+      internalID: 8257534594451152497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_8
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 1154
+        width: 335
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5bb9298d5843a20800000000000000
+      internalID: 3041202813601035690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_9
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 1154
+        width: 333
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38399de91113d76c0800000000000000
+      internalID: -4144102130361724029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 787
+        width: 332
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d04a5be9925d710800000000000000
+      internalID: 1717324594540711212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_11
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 787
+        width: 331
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032fcc48f5f8935f0800000000000000
+      internalID: -776431820332010960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_12
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 787
+        width: 329
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bdba36359a8a020800000000000000
+      internalID: 2353316980920671073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_13
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 787
+        width: 329
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de38824da52a9410800000000000000
+      internalID: 1484540453247794899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_14
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 787
+        width: 330
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89d2653ea3816de0800000000000000
+      internalID: -1341646429736478324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_15
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 420
+        width: 331
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc64bbaf6d095c80800000000000000
+      internalID: -8333614862199132970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 420
+        width: 332
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a5aafc20e847b70800000000000000
+      internalID: 8895891306688698897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_17
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 420
+        width: 333
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d39063787916430800000000000000
+      internalID: 3774464569696140677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_18
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 420
+        width: 334
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80393942a5bc80be0800000000000000
+      internalID: -1510734086961655032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_19
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 420
+        width: 335
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0d4ab11c2668d90800000000000000
+      internalID: -7095875581343641381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 53
+        width: 334
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a715a33eae9cc30800000000000000
+      internalID: 4380290374251412116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_21
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 53
+        width: 334
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b5d5d06c4d14c10800000000000000
+      internalID: 2036142453641009955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_22
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 53
+        width: 333
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119217991c1518d00800000000000000
+      internalID: 973148886433605905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_23
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 53
+        width: 332
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd827b3b4873c780800000000000000
+      internalID: -8663948993615458883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __white_sheep_2_eating_24
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 53
+        width: 332
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7179931ffab7c63e0800000000000000
+      internalID: -2059134934018582761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      __white_sheep_2_eating_0: 3209058270542846551
+      __white_sheep_2_eating_1: -5740661157784271553
+      __white_sheep_2_eating_10: 1717324594540711212
+      __white_sheep_2_eating_11: -776431820332010960
+      __white_sheep_2_eating_12: 2353316980920671073
+      __white_sheep_2_eating_13: 1484540453247794899
+      __white_sheep_2_eating_14: -1341646429736478324
+      __white_sheep_2_eating_15: -8333614862199132970
+      __white_sheep_2_eating_16: 8895891306688698897
+      __white_sheep_2_eating_17: 3774464569696140677
+      __white_sheep_2_eating_18: -1510734086961655032
+      __white_sheep_2_eating_19: -7095875581343641381
+      __white_sheep_2_eating_2: -1944233917915402912
+      __white_sheep_2_eating_20: 4380290374251412116
+      __white_sheep_2_eating_21: 2036142453641009955
+      __white_sheep_2_eating_22: 973148886433605905
+      __white_sheep_2_eating_23: -8663948993615458883
+      __white_sheep_2_eating_24: -2059134934018582761
+      __white_sheep_2_eating_3: 4962182410508732200
+      __white_sheep_2_eating_4: -959260890846567408
+      __white_sheep_2_eating_5: -3121486320302602919
+      __white_sheep_2_eating_6: -1820721990052271382
+      __white_sheep_2_eating_7: 8257534594451152497
+      __white_sheep_2_eating_8: 3041202813601035690
+      __white_sheep_2_eating_9: -4144102130361724029
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
