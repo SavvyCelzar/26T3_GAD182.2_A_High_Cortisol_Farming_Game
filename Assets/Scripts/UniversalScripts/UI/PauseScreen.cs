@@ -10,6 +10,10 @@ public class PauseScreen : MonoBehaviour
    [SerializeField] private Button continueButton;
    [SerializeField] private Button quitButton;
 
+    private AudioSource backgroundMusic;
+    private AudioSource pauseEnabledSFX;
+    private AudioSource pauseDisabledSFX;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -23,6 +27,8 @@ public class PauseScreen : MonoBehaviour
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             Pause();
+            backgroundMusic.Pause();
+            pauseEnabledSFX.Play();
         }
     }
 
@@ -33,7 +39,7 @@ public class PauseScreen : MonoBehaviour
         {
             pauseCanvas = pauseScreen.GetComponent<Canvas>();   
         }
-        GameObject resume = GameObject.Find("PSContinueButton"); // PS = Pause Screen; just differentiates it from the Game Over Screen's buttons that do the same things really
+        GameObject resume = GameObject.Find("PSResumeButton"); // PS = Pause Screen; just differentiates it from the Game Over Screen's buttons that do the same things really
         if(resume != null)
         {
             continueButton = resume.GetComponent<Button>();
@@ -45,7 +51,11 @@ public class PauseScreen : MonoBehaviour
             quitButton = quit.GetComponent<Button>();
         }
 
-        continueButton.onClick.AddListener(Continue);
+        backgroundMusic = GameObject.Find("Background Music").GetComponent<AudioSource>();
+        pauseEnabledSFX = GameObject.Find("PauseEnabledSFX").GetComponent<AudioSource>();
+        pauseDisabledSFX = GameObject.Find("PauseDisabledSFX").GetComponent<AudioSource>();
+
+        continueButton.onClick.AddListener(Resume);
         quitButton.onClick.AddListener(QuitToMenu);
 
     }
@@ -54,12 +64,15 @@ public class PauseScreen : MonoBehaviour
     {
         Time.timeScale = 0;
         pauseCanvas.enabled = true;
+        pauseEnabledSFX.Play();
     }
 
-    private void Continue()
+    private void Resume()
     {
         Time.timeScale = 1;
         pauseCanvas.enabled = false;
+        backgroundMusic.Play();
+        pauseDisabledSFX.Play();
     }
 
     private void QuitToMenu()

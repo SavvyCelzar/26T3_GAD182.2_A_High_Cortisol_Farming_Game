@@ -7,20 +7,26 @@ public class Timer : MonoBehaviour
     #region Variables
 
     [SerializeField] private TextMeshProUGUI timerText;
+    [SerializeField] private WinScreen winScript;
 
-    protected float currentTime = 120f; // protected so you can perhaps change it via a separate inheriting script thats exclusive to your microgame
-    private bool isTimerActive = true;
+    protected float currentTime = 100f; // protected so you can perhaps change it via a separate inheriting script thats exclusive to your microgame
+    protected bool isTimerActive = true;
+
+    private AudioSource bgm;
 
     #endregion
 
     #region Unity Functions (Start and Update)
-    private void Start()
+    protected virtual void Start()
     {
         GameObject text = GameObject.Find("CountdownTimer"); // Name your timer text CountdownTimer so it can automatically assign the text reference here
         if(text != null)
         {
             timerText = text.GetComponent<TextMeshProUGUI>();
         }
+
+        bgm = GameObject.Find("Background Music").GetComponent<AudioSource>();
+        winScript = GameObject.FindFirstObjectByType<WinScreen>();
     }
 
     // Update is called once per frame
@@ -37,6 +43,11 @@ public class Timer : MonoBehaviour
         if (currentTime <= 0)
         {
             StopTimer();
+
+            winScript.WinSFX.Play();
+            bgm.Pause();
+
+            winScript.winCanvas.enabled = true;
         }
     }
 
@@ -62,6 +73,7 @@ public class Timer : MonoBehaviour
     {
         isTimerActive = false;
         currentTime = 0f;
+        Time.timeScale = 0f;
         UpdateTimerText();
     }
 

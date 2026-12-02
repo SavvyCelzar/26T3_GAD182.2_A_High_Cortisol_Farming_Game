@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 243e06394e614e5d99fab26083b707fa
+=======
+guid: 9595c19fad1bde6428ea0a908ff5e38e
+>>>>>>> sort-the-sheep
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

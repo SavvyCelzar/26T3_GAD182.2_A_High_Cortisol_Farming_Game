@@ -7,6 +7,9 @@ public class GameOverScreen : MonoBehaviour
     [SerializeField] private Button restartButton;
     [SerializeField] private Button quitButton;
 
+    private AudioSource backgroundMusic;
+    public AudioSource gameOverSFX;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -17,7 +20,10 @@ public class GameOverScreen : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (gameOverCanvas.enabled)
+        {
+            backgroundMusic.Pause(); 
+        }
     }
     private void GetUIReferencesAndListeners()
     {
@@ -26,10 +32,10 @@ public class GameOverScreen : MonoBehaviour
         {
             gameOverCanvas = gameOverScreen.GetComponent<Canvas>();
         }
-        GameObject restart = GameObject.Find("GOSRestartButton"); // GOS = Game Over Screen (For differentiating the buttons between the pause screen tbh)
-        if (restart != null)
+        GameObject continu = GameObject.Find("GOSContinueButton"); // GOS = Game Over Screen (For differentiating the buttons between the pause screen tbh)
+        if (continu != null)
         {
-            restartButton = restart.GetComponent<Button>();
+            restartButton = continu.GetComponent<Button>();
         }
 
         GameObject quit = GameObject.Find("GOSQuitButton");
@@ -37,6 +43,9 @@ public class GameOverScreen : MonoBehaviour
         {
             quitButton = quit.GetComponent<Button>();
         }
+
+        backgroundMusic = GameObject.Find("Background Music").GetComponent<AudioSource>();
+        gameOverSFX = GameObject.Find("GameOverSFX").GetComponent<AudioSource>();
 
         restartButton.onClick.AddListener(Restart);
         quitButton.onClick.AddListener(QuitToMenu);
