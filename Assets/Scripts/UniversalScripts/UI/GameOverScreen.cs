@@ -51,12 +51,12 @@ public class GameOverScreen : MonoBehaviour
         quitButton.onClick.AddListener(QuitToMenu);
 
     }
-    private void Restart()
+    public void Restart()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
-    private void QuitToMenu()
+    public void QuitToMenu()
     {
         SceneManager.LoadScene("MainMenu"); // Change the name to whatever we call the main menu later in development.
     }

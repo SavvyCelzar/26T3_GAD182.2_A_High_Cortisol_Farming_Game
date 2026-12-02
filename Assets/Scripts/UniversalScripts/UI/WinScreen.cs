@@ -17,12 +17,6 @@ public class WinScreen : MonoBehaviour
         winCanvas.enabled = false;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-       
-    }
-
     private void GetUIReferencesAndListeners()
     {
         GameObject winScreen = GameObject.Find("WinScreen");
@@ -44,18 +38,16 @@ public class WinScreen : MonoBehaviour
 
         WinSFX = GameObject.Find("WinSFX").GetComponent<AudioSource>();
 
-        continueButton.onClick.AddListener(Continue);
+        continueButton.onClick.AddListener(Replay);
         quitButton.onClick.AddListener(QuitToMenu);
     }
 
-    private void Continue()
+    public void Replay()
     {
-        // Proceed to the checklist scene
-
-        //SceneManager.LoadScene("ChecklistScene");
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
-    private void QuitToMenu()
+    public void QuitToMenu()
     {
         SceneManager.LoadScene("MainMenu"); // Change the name to whatever we call the main menu later in development.
     }

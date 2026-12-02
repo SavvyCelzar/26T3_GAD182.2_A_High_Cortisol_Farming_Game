@@ -17,6 +17,7 @@ public class PauseScreen : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Time.timeScale = 1.0f;
         GetUIReferencesAndListeners();
         pauseCanvas.enabled = false; 
     }
@@ -67,7 +68,7 @@ public class PauseScreen : MonoBehaviour
         pauseEnabledSFX.Play();
     }
 
-    private void Resume()
+    public void Resume()
     {
         Time.timeScale = 1;
         pauseCanvas.enabled = false;
@@ -75,7 +76,7 @@ public class PauseScreen : MonoBehaviour
         pauseDisabledSFX.Play();
     }
 
-    private void QuitToMenu()
+    public void QuitToMenu()
     {
         SceneManager.LoadScene("MainMenu"); // Change the name to whatever we call the main menu later in development.
     }
